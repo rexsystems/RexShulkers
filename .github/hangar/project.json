@@ -1,0 +1,26 @@
+{
+  "name": "RexShulkers",
+  "repo": "rexsystems/RexShulkers",
+  "description": "Open a shulker from your hand",
+  "category": "gameplay",
+  "keywords": [
+    "shulker",
+    "backpack",
+    "portable",
+    "storage"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
